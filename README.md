@@ -1,4 +1,14 @@
-# Awesome-Volumetric-Radiology-AI
+<h1 align="center">Volumetric Radiology AI in the Era of Multimodal Large Language Models</h1>
+
+<div align="center">
+  <a href="https://arxiv.org/abs/2608.20549"><img src="https://img.shields.io/badge/arXiv-2608.20549-b31b1b.svg" alt="arXiv:2608.20549"></a>
+  <a href="https://arxiv.org/pdf/2608.20549"><img src="https://img.shields.io/badge/PDF-download-blue.svg" alt="Download PDF"></a>
+</div>
+
+<p align="center">
+  The official resource repository for our review of volumetric radiology foundation models,
+  multimodal large language models, agentic systems, and evaluation benchmarks.
+</p>
 
 <p align="center">
   <img src="figures/fig01_model_agent_coevolution.png" alt="Timeline showing the co-development of volumetric radiology foundation models and agentic systems" width="100%">
@@ -7,18 +17,19 @@
 
 ## Contents
 
-1. [Foundation Models](#foundation-models)  
-   1.1 [Self-Supervised Pre-training](#self-supervised-pre-training)  
-   1.2 [Contrastive Learning (CLIP-based Methods)](#contrastive-learning-clip-based-methods)  
-   1.3 [MLLM-based Methods](#mllm-based-methods)  
-   1.3.1 [2D-only](#2d-only)  
-   1.3.2 [Unified 2D + Serialized-3D](#unified-2d--serialized-3d)  
-   1.3.3 [Native 3D-Volume](#native-3d-volume)
-2. [Agentic Systems](#agentic-systems)
-3. [Datasets & Benchmarks](#datasets--benchmarks)
+- [Foundation Models](#foundation-models)
+  - [Self-Supervised Pre-training](#self-supervised-pre-training)
+  - [Contrastive Learning (CLIP-based Methods)](#contrastive-learning-clip-based-methods)
+  - [MLLM-based Methods](#mllm-based-methods)
+    - [2D-only](#2d-only)
+    - [Unified 2D + Serialized-3D](#unified-2d--serialized-3d)
+    - [Native 3D-Volume](#native-3d-volume)
+- [Agentic Systems](#agentic-systems)
+- [Datasets & Benchmarks](#datasets--benchmarks)
 <!-- 4. [Related Surveys](#related-surveys) -->
 
 ---
+
 ## Foundation Models
 
 <p align="center">
