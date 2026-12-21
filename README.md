@@ -157,6 +157,7 @@
 | Med-PaLM M | Towards Generalist Biomedical AI | NEJM AI 2024 / arXiv | 2023.07 | [Paper](https://arxiv.org/abs/2307.14334) | [Project](https://sites.research.google/gr/med-palm/) |
 | Qilin-Med-VL | Qilin-Med-VL: Towards Chinese Large Vision-Language Model for General Healthcare | arXiv | 2023.10 | [Paper](https://arxiv.org/abs/2310.17956) | - |
 | R2GenGPT | R2GenGPT: Radiology Report Generation with Frozen LLMs | Meta-Radiology | 2023.11 | [Paper](https://arxiv.org/abs/2309.09812) | - |
+| CheXagent | A Vision-Language Foundation Model to Enhance Efficiency of Chest X-ray Interpretation | arXiv | 2024.01 |[Paper](https://arxiv.org/abs/2401.12208) | [Project](https://github.com/Stanford-AIMI/CheXagent) |
 | BiRD | A Refer-and-Ground Multimodal Large Language Model for Biomedicine | MICCAI 2024 | 2024.06 | [Paper](https://arxiv.org/abs/2406.18146) | - |
 | HuatuoGPT-Vision | Towards Injecting Medical Visual Knowledge into Multimodal LLMs at Scale | EMNLP24 | 2024.06 | [Paper](https://arxiv.org/abs/2406.19280) | [Project](https://github.com/freedomintelligence/huatuogpt-vision) |
 | Llama3-Med | Advancing High Resolution Vision-Language Models in Biomedicine | arXiv | 2024.06 | [Paper](https://arxiv.org/abs/2406.09454) | [Project](https://github.com/standardmodelbio/Llama3-Med) |
