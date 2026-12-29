@@ -512,6 +512,7 @@
 | Brain Oncology 3D MRI-Text | Multi-LLM Collaborative MRI Report Generation for Visual Instruction Tuning in Brain Oncology | 2026.07 | arXiv | [Paper](https://arxiv.org/abs/2607.14581) | - |
 | COBRA2026 | COBRA2026: a large-scale multicenter pelvic cone-beam computed tomography projection dataset | 2026.07 | arXiv | [Paper](https://arxiv.org/abs/2607.20037) | [Project](https://doi.org/10.5281/zenodo.21322350) |
 | GLI-AL | GLI-AL: A Multi-Modal Glioma MRI Label Resource with Unified Anatomy-Lesion Labels | 2026.07 | arXiv | [Paper](https://arxiv.org/abs/2607.22135) | [Project](https://www.synapse.org/Synapse:syn75210889/wiki/) |
+| RadAIBench | RadAIBench: Multi-Modality Radiology AI Benchmark (X-ray, 3D CT, Brain MRI & Clinical Report Audits) | 2026.12 | Live Benchmark | - | [Project](https://radaibench.org/) |
 ---
 
 <!-- ## **Related Surveys**
